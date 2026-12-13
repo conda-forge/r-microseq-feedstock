@@ -3,7 +3,7 @@
 
 package:
   name: r-microseq
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 5287153f371977b5c0ccf074c2ce8126ea9abcdf1ea9b5c2a4bda820b8049093
 
 build:
-  number: 0
+  number: 1
   rpaths:
     - lib/R/lib/
     - lib/
